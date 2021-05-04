@@ -15,7 +15,7 @@ In the `Hierarchy` window, right click. `XR`>`Device-based`>`Room-scale XR Rig`.
 1. Create a new empty game object (right click > `Create Empty`), and name it something like "Controllers"
 2. Move the 2 objects link to the XR controllers as child to this object : from `XR Rig > Camera Offset` to `Controllers`
 3. Select both Controllers objects and remove components `XR Interactor Line Visual`, `Line Renderer` and `XR Ray Interactor`
-4. Select `XR Rig` object and add to it a `RigidBody` (`Add Component > RigidBody`)
+4. Select `XR Rig` object and add to it a `RigidBody` (`Add Component > RigidBody`) and set `use_gravity` to false
 5. Create a new empty game object (right click > `Create Empty`), and name it something like "Direction"
 6. Add to it script `Inertie (`Add Component > Inertie`)
 7. Into `Inertie` properties, drag and drop : 
