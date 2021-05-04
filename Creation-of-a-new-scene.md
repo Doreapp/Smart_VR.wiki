@@ -22,7 +22,7 @@ In the `Hierarchy` window, right click. `XR`>`Device-based`>`Room-scale XR Rig`.
 * `Main Camera` (in `XR Rig`) to `head`
 * `XR Rig` to `Cam`
 * `XR Rig` to `Player`
-* `RightHand Controller` (or `LeftHand controller if you want to use the left controller) to `Controller`
+* `RightHand Controller` (or `LeftHand controller` if you want to use the left controller) to `Controller`
 8. Set properties : 
 * `Coef speed`, defining the speed of the player
 * `Min angle`, defining the minimum angle of the player for a rotation to begin
